@@ -1,0 +1,2 @@
+A Virtual Lab is an isolated network of virtual machines that communicate in order to sandbox various cyber threats and simulate scenarios.
+Other people define a virtual lab as a hardened virtual network that implemented all the latest security features. People build these in order to express their level of understanding when it comes to networking and system hardening.
