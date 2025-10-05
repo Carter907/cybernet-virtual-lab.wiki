@@ -1,0 +1,1 @@
+The goal of this repository is to simulate various cyberattacks and scenarios in various case studies. Each of these virtual labs will be based on situations I've come across through exploration of the virtual lab environment and from external resources I've read in my learning.
