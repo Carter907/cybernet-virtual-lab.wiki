@@ -1,0 +1,1 @@
+This section talks about the different simulated attacks between Kali boxes on an internal network.
