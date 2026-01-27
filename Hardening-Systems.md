@@ -1,0 +1,1 @@
+This section talks about the hardening procedures taken to protect a system from an attacker in an internal network
